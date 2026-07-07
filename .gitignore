@@ -1,0 +1,52 @@
+﻿# ─── Heavy files (stored on Drive, linked from README) ───
+models/
+hf_cache/
+rembg_cache/
+data/
+ad_outputs/
+ad_outputs_7a/
+ad_outputs_7b/
+stylegan2-ada-pytorch/
+*.pkl
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.safetensors
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+
+# ─── Jupyter ───
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── Streamlit ───
+.streamlit/secrets.toml
+
+# ─── Environment / secrets ───
+.env
+*.env
