@@ -4,6 +4,8 @@
 
 Built as a Semester 6 Project-Based Learning (PBL-2) deliverable at Symbiosis Institute of Technology, Pune. This repository contains my individual contribution: the unified Streamlit application, the RL bandit module, and the end-to-end pipeline integration.
 
+Complete Demonstration: https://www.youtube.com/watch?v=W710OEIbf4g
+
 ---
 
 ## Overview
